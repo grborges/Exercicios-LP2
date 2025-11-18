@@ -132,8 +132,11 @@ void liberar_lista(lista *L)
 
 }
 
-
-
+//simula a fila FIFO
+void enfileirar(lista *L, int valor) {
+    // Alias (apelido) para a inserção no fim 
+    inserir_fim(L, valor);
+}
 
 int main()
 {
